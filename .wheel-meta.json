@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1047,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-114",
+  "project": "mortgage-broker-central-coast-first-home-bb1a15aa4de29955f25017",
+  "parent_t1_ref": "financebrokercentralcoast-156",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast first home",
+  "intended_url": "https://sitesau.github.io/financebrokercentralcoast-114/",
+  "tier": "T2",
+  "writeback_nonce": "7373cc26ff22976c",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/mortgage-broker-central-coast-refinancing-cc3e4d4a7084511d164fc/",
+      "anchor": "this mortgage broker central coast refinancing resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
